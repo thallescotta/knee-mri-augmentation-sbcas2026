@@ -1,0 +1,53 @@
+{
+    "level_name": "level4_very_strong",
+    "parameters": {
+        "rotation_deg": 20,
+        "translation_frac": 0.2,
+        "noise_sigma": 0.05
+    },
+    "average_metrics": {
+        "accuracy": {
+            "mean": 82.09023743725677,
+            "std": 1.3735776074332362
+        },
+        "auc_roc": {
+            "mean": 0.9003612124626843,
+            "std": 0.008215361290146975
+        },
+        "f1_score": {
+            "mean": 0.805533914966678,
+            "std": 0.01270954257887098
+        },
+        "sensitivity": {
+            "mean": 0.8382590160156701,
+            "std": 0.035267564398863874
+        },
+        "specificity": {
+            "mean": 0.8071160776034653,
+            "std": 0.04043956707917699
+        }
+    },
+    "timing": {
+        "average_time_per_fold_minutes": 51.95401465892792,
+        "total_time_minutes": 259.7700732946396
+    },
+    "global_metrics": {
+        "accuracy": 82.09005376344086,
+        "auc_roc": 0.89764442632007,
+        "auc_pr": 0.878115433523784,
+        "f1_score": 0.8055454213790587,
+        "sensitivity": 0.8382687927107062,
+        "specificity": 0.8071127185051236,
+        "precision": 0.7752808988764045,
+        "negative_predictive_value": 0.8627577319587629,
+        "n_samples": 2976,
+        "n_positive": 1317,
+        "n_negative": 1659,
+        "confusion_matrix": {
+            "true_negative": 1339,
+            "false_positive": 320,
+            "false_negative": 213,
+            "true_positive": 1104
+        }
+    }
+}

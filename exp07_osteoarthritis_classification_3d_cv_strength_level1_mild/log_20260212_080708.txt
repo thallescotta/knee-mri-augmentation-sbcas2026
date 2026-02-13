@@ -1,0 +1,8 @@
+2026-02-12 08:07:08,672 - INFO - GPU principal: NVIDIA GeForce RTX 2080 Ti
+2026-02-12 08:07:08,673 - INFO - Multi-GPU habilitado: 2 GPUs
+2026-02-12 08:07:08,673 - INFO - Dataset: 2976 amostras
+2026-02-12 08:07:08,676 - INFO - Fold 1: Oversampling aplicado
+2026-02-12 08:51:12,539 - INFO - Fold 2: Oversampling aplicado
+2026-02-12 09:39:49,440 - INFO - Fold 3: Oversampling aplicado
+2026-02-12 10:17:40,550 - INFO - Fold 4: Oversampling aplicado
+2026-02-12 10:52:02,447 - INFO - Fold 5: Oversampling aplicado

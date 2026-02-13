@@ -1,0 +1,25 @@
+{
+    "fold": 5,
+    "train_samples": 2656,
+    "val_samples": 595,
+    "duration_minutes": 37.04132374127706,
+    "metrics": {
+        "accuracy": 68.73949579831933,
+        "auc_roc": 0.7681268882175227,
+        "auc_pr": 0.7258112979533132,
+        "f1_score": 0.6748251748251748,
+        "sensitivity": 0.7310606060606061,
+        "specificity": 0.6525679758308157,
+        "precision": 0.6266233766233766,
+        "negative_predictive_value": 0.7526132404181185,
+        "n_samples": 595,
+        "n_positive": 264,
+        "n_negative": 331,
+        "confusion_matrix": {
+            "true_negative": 216,
+            "false_positive": 115,
+            "false_negative": 71,
+            "true_positive": 193
+        }
+    }
+}

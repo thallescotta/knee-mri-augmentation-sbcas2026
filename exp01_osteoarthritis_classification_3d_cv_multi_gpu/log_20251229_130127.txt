@@ -1,0 +1,20 @@
+2025-12-29 13:01:28,193 - INFO - GPU principal: NVIDIA GeForce RTX 2080 Ti
+2025-12-29 13:01:28,193 - INFO - VRAM: 11.35 GB
+2025-12-29 13:01:28,194 - INFO - Multi-GPU habilitado: 2 GPUs disponíveis
+2025-12-29 13:01:28,194 - INFO -   GPU 0: NVIDIA GeForce RTX 2080 Ti - 11.35 GB
+2025-12-29 13:01:28,194 - INFO -   GPU 1: NVIDIA GeForce RTX 2080 Ti - 11.35 GB
+2025-12-29 13:01:28,194 - INFO - AMP: True (batch_size=32)
+2025-12-29 13:01:28,194 - INFO - Workers DataLoader: 4
+2025-12-29 13:01:28,194 - INFO - Carregando dados:
+2025-12-29 13:01:28,194 - INFO -   Normal: /home/thalles.fontainha/dataset/OAI-MRI-3DDESS/normal-3DESS-128-64.npy
+2025-12-29 13:01:28,194 - INFO -   Abnormal: /home/thalles.fontainha/dataset/OAI-MRI-3DDESS/abnormal-3DESS-128-64.npy
+2025-12-29 13:01:28,195 - INFO - Dataset: 2976 amostras
+2025-12-29 13:01:28,196 - INFO -   Normais: 1659
+2025-12-29 13:01:28,196 - INFO -   Anormais: 1317
+2025-12-29 13:01:28,198 - INFO - 
+Criando 5-fold Stratified CV
+2025-12-29 13:01:28,199 - INFO - Fold 1: Oversampling aplicado
+2025-12-29 13:30:54,077 - INFO - Fold 2: Oversampling aplicado
+2025-12-29 14:06:03,825 - INFO - Fold 3: Oversampling aplicado
+2025-12-29 14:39:40,327 - INFO - Fold 4: Oversampling aplicado
+2025-12-29 15:11:30,813 - INFO - Fold 5: Oversampling aplicado

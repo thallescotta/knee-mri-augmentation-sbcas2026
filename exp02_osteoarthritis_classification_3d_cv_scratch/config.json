@@ -1,0 +1,49 @@
+{
+    "BASE_DIR": "/home/thalles.fontainha/dataset/OAI-MRI-3DDESS",
+    "DATA_DIR": "/home/thalles.fontainha/dataset/OAI-MRI-3DDESS",
+    "OUTPUT_DIR": "/home/thalles.fontainha/2026",
+    "EXP_NAME": "exp02_osteoarthritis_classification_3d_cv_scratch",
+    "NORMAL_FILE": "normal-3DESS-128-64.npy",
+    "ABNORMAL_FILE": "abnormal-3DESS-128-64.npy",
+    "BATCH_SIZE": 32,
+    "NUM_EPOCHS": 50,
+    "EARLY_STOP_PATIENCE": 15,
+    "LEARNING_RATE": 0.0001,
+    "WEIGHT_DECAY": 1e-05,
+    "PRETRAINED": false,
+    "LOSS_TYPE": "bce",
+    "POS_WEIGHT_AUTO": true,
+    "AUGMENTATION": true,
+    "AMP": true,
+    "NUM_WORKERS": 4,
+    "PIN_MEMORY": true,
+    "MULTI_GPU": true,
+    "GPU_IDS": [
+        0,
+        1
+    ],
+    "N_SPLITS": 5,
+    "SEED": 42,
+    "OVERSAMPLE": true,
+    "LOG_LEVEL": "INFO",
+    "gpu_info": [
+        {
+            "id": "0",
+            "name": "NVIDIA GeForce RTX 2080 Ti",
+            "memory_total": "11.0 GB",
+            "memory_used": "0.0 GB",
+            "memory_free": "10.6 GB",
+            "utilization": "0%"
+        },
+        {
+            "id": "1",
+            "name": "NVIDIA GeForce RTX 2080 Ti",
+            "memory_total": "11.0 GB",
+            "memory_used": "0.0 GB",
+            "memory_free": "10.6 GB",
+            "utilization": "0%"
+        }
+    ],
+    "cuda_available": true,
+    "cuda_device_count": 2
+}

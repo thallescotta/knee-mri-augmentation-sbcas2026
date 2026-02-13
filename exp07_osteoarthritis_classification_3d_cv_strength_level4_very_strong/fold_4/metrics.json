@@ -1,0 +1,19 @@
+{
+    "accuracy": 82.18487394957982,
+    "auc_roc": 0.8939713225525676,
+    "auc_pr": 0.8770874980746947,
+    "f1_score": 0.79296875,
+    "sensitivity": 0.7718631178707225,
+    "specificity": 0.8614457831325302,
+    "precision": 0.8152610441767069,
+    "negative_predictive_value": 0.8265895953757225,
+    "n_samples": 595,
+    "n_positive": 263,
+    "n_negative": 332,
+    "confusion_matrix": {
+        "true_negative": 286,
+        "false_positive": 46,
+        "false_negative": 60,
+        "true_positive": 203
+    }
+}

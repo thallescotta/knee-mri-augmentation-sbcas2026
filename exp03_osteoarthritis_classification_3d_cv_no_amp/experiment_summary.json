@@ -1,0 +1,229 @@
+{
+    "experiment": "exp03_osteoarthritis_classification_3d_cv_no_amp",
+    "timestamp": "2025-12-30T04:15:16.508196",
+    "system_info": {
+        "python_version": "3.10.19",
+        "pytorch_version": "2.0.1+cu118",
+        "gpu_count": 2,
+        "gpus": [
+            "NVIDIA GeForce RTX 2080 Ti",
+            "NVIDIA GeForce RTX 2080 Ti"
+        ],
+        "seed": 42,
+        "hostname": "deep-02"
+    },
+    "config": {
+        "BASE_DIR": "/home/thalles.fontainha/dataset/OAI-MRI-3DDESS",
+        "DATA_DIR": "/home/thalles.fontainha/dataset/OAI-MRI-3DDESS",
+        "OUTPUT_DIR": "/home/thalles.fontainha/2026",
+        "EXP_NAME": "exp03_osteoarthritis_classification_3d_cv_no_amp",
+        "NORMAL_FILE": "normal-3DESS-128-64.npy",
+        "ABNORMAL_FILE": "abnormal-3DESS-128-64.npy",
+        "BATCH_SIZE": 32,
+        "NUM_EPOCHS": 50,
+        "EARLY_STOP_PATIENCE": 15,
+        "LEARNING_RATE": 0.0001,
+        "WEIGHT_DECAY": 1e-05,
+        "PRETRAINED": true,
+        "LOSS_TYPE": "bce",
+        "POS_WEIGHT_AUTO": true,
+        "AUGMENTATION": true,
+        "AMP": false,
+        "NUM_WORKERS": 4,
+        "PIN_MEMORY": true,
+        "MULTI_GPU": true,
+        "GPU_IDS": [
+            0,
+            1
+        ],
+        "N_SPLITS": 5,
+        "SEED": 42,
+        "OVERSAMPLE": true,
+        "LOG_LEVEL": "INFO",
+        "gpu_info": [
+            {
+                "id": "0",
+                "name": "NVIDIA GeForce RTX 2080 Ti",
+                "memory_total": "11.0 GB",
+                "memory_used": "0.0 GB",
+                "memory_free": "10.6 GB",
+                "utilization": "0%"
+            },
+            {
+                "id": "1",
+                "name": "NVIDIA GeForce RTX 2080 Ti",
+                "memory_total": "11.0 GB",
+                "memory_used": "0.0 GB",
+                "memory_free": "10.6 GB",
+                "utilization": "0%"
+            }
+        ],
+        "cuda_available": true,
+        "cuda_device_count": 2
+    },
+    "fold_results": [
+        {
+            "fold": 2,
+            "train_samples": 2654,
+            "val_samples": 595,
+            "duration_minutes": 111.36909954547882,
+            "metrics": {
+                "accuracy": 81.68067226890756,
+                "auc_roc": 0.9006367676027303,
+                "auc_pr": 0.8786161144962967,
+                "f1_score": 0.8117443868739206,
+                "sensitivity": 0.8935361216730038,
+                "specificity": 0.7560240963855421,
+                "precision": 0.7436708860759493,
+                "negative_predictive_value": 0.899641577060932,
+                "n_samples": 595,
+                "n_positive": 263,
+                "n_negative": 332,
+                "confusion_matrix": {
+                    "true_negative": 251,
+                    "false_positive": 81,
+                    "false_negative": 28,
+                    "true_positive": 235
+                }
+            }
+        },
+        {
+            "fold": 3,
+            "train_samples": 2654,
+            "val_samples": 595,
+            "duration_minutes": 125.28438102801641,
+            "metrics": {
+                "accuracy": 76.1344537815126,
+                "auc_roc": 0.8693595675477576,
+                "auc_pr": 0.8531821729496583,
+                "f1_score": 0.757679180887372,
+                "sensitivity": 0.844106463878327,
+                "specificity": 0.6957831325301205,
+                "precision": 0.6873065015479877,
+                "negative_predictive_value": 0.8492647058823529,
+                "n_samples": 595,
+                "n_positive": 263,
+                "n_negative": 332,
+                "confusion_matrix": {
+                    "true_negative": 231,
+                    "false_positive": 101,
+                    "false_negative": 41,
+                    "true_positive": 222
+                }
+            }
+        },
+        {
+            "fold": 4,
+            "train_samples": 2654,
+            "val_samples": 595,
+            "duration_minutes": 131.4274414141973,
+            "metrics": {
+                "accuracy": 81.84873949579831,
+                "auc_roc": 0.8882106372257089,
+                "auc_pr": 0.8711744072091151,
+                "f1_score": 0.7890625,
+                "sensitivity": 0.7680608365019012,
+                "specificity": 0.858433734939759,
+                "precision": 0.8112449799196787,
+                "negative_predictive_value": 0.8236994219653179,
+                "n_samples": 595,
+                "n_positive": 263,
+                "n_negative": 332,
+                "confusion_matrix": {
+                    "true_negative": 285,
+                    "false_positive": 47,
+                    "false_negative": 61,
+                    "true_positive": 202
+                }
+            }
+        },
+        {
+            "fold": 5,
+            "train_samples": 2656,
+            "val_samples": 595,
+            "duration_minutes": 119.05445520877838,
+            "metrics": {
+                "accuracy": 82.18487394957982,
+                "auc_roc": 0.8919825139613659,
+                "auc_pr": 0.8731400742515274,
+                "f1_score": 0.7871485943775101,
+                "sensitivity": 0.7424242424242424,
+                "specificity": 0.8851963746223565,
+                "precision": 0.8376068376068376,
+                "negative_predictive_value": 0.8116343490304709,
+                "n_samples": 595,
+                "n_positive": 264,
+                "n_negative": 331,
+                "confusion_matrix": {
+                    "true_negative": 293,
+                    "false_positive": 38,
+                    "false_negative": 68,
+                    "true_positive": 196
+                }
+            }
+        }
+    ],
+    "average_metrics": {
+        "accuracy": {
+            "mean": 80.46218487394957,
+            "std": 2.5052025522292145
+        },
+        "auc_roc": {
+            "mean": 0.8875473715843907,
+            "std": 0.011426273594384197
+        },
+        "f1_score": {
+            "mean": 0.7864086655347007,
+            "std": 0.01920203372003426
+        },
+        "sensitivity": {
+            "mean": 0.8120319161193685,
+            "std": 0.060104900417611
+        },
+        "specificity": {
+            "mean": 0.7988593346194445,
+            "std": 0.07658778414620679
+        }
+    },
+    "timing_metrics": {
+        "average_time_per_fold_minutes": 121.78384429911773,
+        "total_time_minutes": 487.1353771964709,
+        "time_std_minutes": 7.43587916453482
+    },
+    "global_metrics": {
+        "accuracy": 79.88795518207283,
+        "auc_roc": 0.8807256911040868,
+        "auc_pr": 0.864072754203373,
+        "f1_score": 0.7859272510435301,
+        "sensitivity": 0.835234474017744,
+        "specificity": 0.7700803212851406,
+        "precision": 0.7421171171171171,
+        "negative_predictive_value": 0.855072463768116,
+        "n_samples": 1785,
+        "n_positive": 789,
+        "n_negative": 996,
+        "confusion_matrix": {
+            "true_negative": 767,
+            "false_positive": 229,
+            "false_negative": 130,
+            "true_positive": 659
+        }
+    },
+    "dataset_info": {
+        "total_samples": 2976,
+        "normal_samples": 1659,
+        "abnormal_samples": 1317,
+        "class_ratio": 0.4425403225806452
+    },
+    "performance": {
+        "multi_gpu_enabled": true,
+        "amp_enabled": false,
+        "pretrained": true,
+        "final_batch_size": 16,
+        "training_mode": "SEM MIXED PRECISION (AMP=False)"
+    },
+    "experiment_comparison": {
+        "note": "Comparar com Experimento 01 (AMP=True) para medir impacto do mixed precision",
+        "expected_difference": "Tempo de treino esperado 2-3x maior que Experimento 01, AUC similar"
+    }
+}

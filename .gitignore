@@ -1,0 +1,23 @@
+# Cache Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Metadados de sistema
+.DS_Store
+Thumbs.db
+
+# Pasta old (scripts antigos)
+old/
+
+# Temporários
+*.tmp
+
+# Notas pessoais
+
+# Arquivos de saída (nohup, etc.)
+*.out
+
+# Notas pessoais (ignorar arquivos de texto na raiz)
+comparação\ entre\ ex1-ex2-ex3.txt
+proximos\ passos.txt

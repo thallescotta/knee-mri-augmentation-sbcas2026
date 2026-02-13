@@ -1,0 +1,13 @@
+2026-02-11 20:54:05,178 - INFO - GPU principal: NVIDIA GeForce RTX 2080 Ti
+2026-02-11 20:54:05,178 - INFO - Multi-GPU habilitado: 2 GPUs
+2026-02-11 20:54:05,178 - INFO - AMP: True
+2026-02-11 20:54:05,178 - INFO - Augmentation: False
+2026-02-11 20:54:05,179 - INFO - Dataset: 2976 amostras
+2026-02-11 20:54:05,179 - INFO -   Normais: 1659, Anormais: 1317
+2026-02-11 20:54:05,180 - INFO - 
+Criando 5-fold Stratified CV
+2026-02-11 20:54:05,181 - INFO - Fold 1: Oversampling aplicado
+2026-02-11 21:22:37,228 - INFO - Fold 2: Oversampling aplicado
+2026-02-11 21:49:58,585 - INFO - Fold 3: Oversampling aplicado
+2026-02-11 22:20:52,196 - INFO - Fold 4: Oversampling aplicado
+2026-02-11 22:48:22,172 - INFO - Fold 5: Oversampling aplicado
