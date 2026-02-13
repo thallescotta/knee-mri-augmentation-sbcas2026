@@ -206,21 +206,6 @@ https://dippg.cefet-rj.br/ppeel/index.php/en/ultimas-noticias/57-estrutura/233-l
 
 ---
 
-## Citação
-
-Se este repositório ajudar seu trabalho, cite o artigo (placeholder — atualize após aceite/publicação):
-
-```bibtex
-@inproceedings{fontainha2026kneeaugmentation,
-  title     = {Avaliação de Técnicas de Data Augmentation para Classificação de Imagens Volumétricas de Ressonância Magnética do Joelho},
-  author    = {Fontainha, Thalles Cotta and Henriques, Felipe da R. and Lima, Amaro A. and Araujo, Gabriel M. and Tesch, Ricardo de S.},
-  booktitle = {Simp{'o}sio Brasileiro de Computa{\c{c}}{\~a}o Aplicada {\`a} Sa{'u}de (SBCAS)} ,
-  year      = {2026}
-}
-```
-
----
-
 ## Autor correspondente
 
 - Thalles Cotta Fontainha — `thalles.fontainha@aluno.cefet-rj.br`
@@ -229,7 +214,4 @@ Se este repositório ajudar seu trabalho, cite o artigo (placeholder — atualiz
 
 ## Licença
 
-Este projeto é licenciado sob a licença **MIT**.
-
-- Veja o arquivo [LICENSE](LICENSE) para detalhes.
-- O painel **Languages** do GitHub (percentual de linguagens) é calculado automaticamente a partir dos arquivos do repositório.
+Este projeto está licenciado sob a licença **MIT** — consulte o arquivo [LICENSE](LICENSE).
